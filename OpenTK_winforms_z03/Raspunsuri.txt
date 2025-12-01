@@ -1,0 +1,26 @@
+﻿	Modificați aplicația oferită astfel încât să realizați texturarea pe diverse
+	obiecte 3D (volumetrice) sau pe suprafețe non-rectangulare. Ce observați? 
+
+Texturarea suprafetelor neregulate sau non-rectangulare poate duce la aparitia de efecte de distorsiune.
+
+
+	Utilizați pentru texturare imagini cu transparență și fără. Ce observați?
+
+Am observat ca, daca folosesc imaginea obisnuita , aceasta acopera complet suprafata obiectului si nu se vede nimic prin ea.	
+
+	
+	Ce formate de imagine pot fi aplicate în procesul de texturare în OpenGL?
+
+OpenGL accepta (JPG, PNG, BMP, TGA, TIFF, GIF), atat timp cat folosim (System.Drawing.Bitmap)
+
+	Specificați ce se întâmplă atunci când se modifică culoarea (prin manipularea canalelor RGB) obiectului texturat. 
+
+Culoarea setata din cod functioneaza ca un filtru peste textura.
+Daca punem alb textura ramane neschimbata, se vede poza originala.
+Daca punem rosu, textura capata o tenta rosie
+
+	Ce deosebiri există între scena ce utilizează obiecte texturate în modul iluminare activat, respectiv dezactivat? 
+
+Iluminare dezactivata, textura se vede "plata", la luminozitate maxima peste tot. Nu exista umbre sau reflexii
+Iluminare activata: Textura interactioneaza cu lumina
+
